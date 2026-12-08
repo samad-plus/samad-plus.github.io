@@ -1,0 +1,21 @@
+#sp-home-settings{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:82px;width:100%;padding:8px 5px;border:0;border-radius:9px;background:transparent;color:#396942;font:inherit;font-weight:600;cursor:pointer;text-align:center}
+#sp-home-settings:hover{background:#eef7ee}#sp-home-settings:focus-visible{outline:2px solid #49aa55;outline-offset:2px}.sp-home-settings-wrap{min-width:0}
+/* Keep native table cells as table-cells. Only style our own child block. */
+.ant-table-content > table > .ant-table-tbody > tr.ant-table-row > td.ant-table-cell > .sp-report-food-names {
+  display:block; box-sizing:border-box; contain:inline-size; width:100%; min-width:0;
+  margin:0; padding:1px 8px 4px; text-align:center; direction:rtl;
+  font-family:inherit; font-size:13px; font-weight:500; line-height:20px;
+  color:#315e38; white-space:normal; overflow-wrap:anywhere;
+}
+
+/* Three lines per meal: native status, food name, cafeteria name. */
+.sp-report-food-names > .sp-report-food-pair > .sp-report-food-line {
+  display:block; color:rgba(0,0,0,.88); font:inherit; text-align:center;
+}
+.sp-report-food-names > .sp-report-food-pair > .sp-report-self-line {
+  display:block; color:#315e38; font:inherit; text-align:center;
+}
+.sp-report-food-names > .sp-report-food-pair + .sp-report-food-pair { margin-top:4px; }
+
+/* Scope vertical layout to our annotations, never the native td or status. */
+.sp-report-food-names > .sp-report-food-pair { display:flex !important; flex-direction:column !important; align-items:stretch !important; width:100%; }
